@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T06:56:04+00:00",
+  "updated_at": "2027-01-02T06:17:44+00:00",
   "items": [
     {
       "id": "046c8d93ad43d0c2",
@@ -12,6 +12,114 @@
       "lat": 50.58,
       "lon": 22.54,
       "category": "nato"
+    },
+    {
+      "id": "ca7fdec2b2456a6e",
+      "title": "What Ukrainian-Norwegian Desna air defense system could mean for Russian strikes - The Kyiv Independent",
+      "summary": "報道見出しに基づく自動収集記事。事実関係・場所・日時はリンク先の原文で確認してください。",
+      "date": "2027-01-01",
+      "source": "The Kyiv Independent",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZE9oV2RPZUwxV0lsM3JHaVZQSW5pV3J5ZGhtSFpSYklnN0dyMTZLUjNVWVdOakZiYXpSbjktWUczRlM3eGxTSlFrQnVCbkV0UjMzOFg1UnQ0WkYzejhkXzZkY1BfZFd2VGx3UWRkZU1UUEtpNnE0U0NNelMyRUsxVWFpRVM0dXNUdTdwR0NRRW1oSlJhOHZLUk0yV2xfd1VfT2VqclJrTW9Db0U0WFE?oc=5",
+      "place": "キーウ",
+      "lat": 50.4501,
+      "lon": 30.5234,
+      "category": "military"
+    },
+    {
+      "id": "cbc6a877d5f92ca6",
+      "title": "2,700 Missiles, 70,000 Drones: How Russia’s 2026 Air War Turned to Ballistic Strikes Ukraine Can’t Stop - Kyiv Post",
+      "summary": "報道見出しに基づく自動収集記事。事実関係・場所・日時はリンク先の原文で確認してください。",
+      "date": "2027-01-01",
+      "source": "Kyiv Post",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBwZEFUeDI1MXlXSHhpM0JuTVE3cHlVcGdZenl0VjRSUEJkU1lOVnM3SEtwVmRSeDgydGtYWnl1TU1uaTBuWG1ock9QQQ?oc=5",
+      "place": "キーウ",
+      "lat": 50.4501,
+      "lon": 30.5234,
+      "category": "military"
+    },
+    {
+      "id": "67acc3689c1634fe",
+      "title": "Ukraine-Russia war latest: Kyiv and Moscow accuse each other of thousands of ceasefire violations over New Year - Yahoo News Canada",
+      "summary": "報道見出しに基づく自動収集記事。事実関係・場所・日時はリンク先の原文で確認してください。",
+      "date": "2027-01-01",
+      "source": "Yahoo News Canada",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9tTFJ2a1NpSFNCRExQNjFrMmZwYU9FZXVPa3loM3BQdDB0dmM2OEpmNUtZWFV6eldLTC12ZExxUzdKRDNPRm5VQ01XbjBWUm01MVNDSkp0Q0NRUjVRcUJPN2FPeF9MT3hpcjlVcEduTEpISHA5UWF3VnVmRmM?oc=5",
+      "place": "キーウ",
+      "lat": 50.4501,
+      "lon": 30.5234,
+      "category": "diplomacy"
+    },
+    {
+      "id": "5bd462d6585dd067",
+      "title": "Missile War Monitor: Russian drone kills a child in Kharkiv as the New Year truce halts long-range strikes - IntelliNews",
+      "summary": "報道見出しに基づく自動収集記事。事実関係・場所・日時はリンク先の原文で確認してください。",
+      "date": "2027-01-01",
+      "source": "IntelliNews",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZmZIcU1ITGYwU2dYWkxtTms5V3pFOTRCVlhudU5yLURuMVBhUFlGeUgtT2x0VktVRl9SLWl4REx5eDYzTTA2Y0Q2Z0xMLVVWSFNoSWwwX1Bqb2Z2c1FBM0VDQzNZeXVaY0ctY3dFNXZ3OTVJa09kU1JpcXc5c0UxLUQ2RURMcTBabVNOOHFab2dPb0RBREdrWEtpTjFqbGMwUTVDMVlGN3FmOHE4NHZpZUN1RURJUDZiYmxaMEtqOEdvVXREODhLOUZuRmpxQWc?oc=5",
+      "place": "ハルキウ",
+      "lat": 49.9935,
+      "lon": 36.2304,
+      "category": "military"
+    },
+    {
+      "id": "b0de5718a09d377b",
+      "title": "Poland Confronts Moscow With Photographic Evidence After Russian Drone Crashes on NATO Territory - UNITED24 Media",
+      "summary": "報道見出しに基づく自動収集記事。事実関係・場所・日時はリンク先の原文で確認してください。",
+      "date": "2027-01-01",
+      "source": "UNITED24 Media",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZGo3Y3NESHVNUGlaM0JxMkFzSVlHeXU3VjVqeXd2VTVZdmFiWDU1bmU4ZGkxbW5QY1pNdXI0VGFtVFZRaE0zOUhwOGJTTzJnajAtWjVoUlN1dVo0dHRodG5HODVBaWFRc3BHNGNOTHFlb2RoVF94dkJGNDcwZnBjUHd1b2pIdktLRkFxQmlrbXh3ZlJuSmUxU09jcHVoYmwtQ1BraldEZ1JxNUJFUTRSVV9UQnk4TXQzUlZBbm13ZWNpOWxWMFFFNklEZHh2Smc?oc=5",
+      "place": "ポーランド南東部",
+      "lat": 50.58,
+      "lon": 22.54,
+      "category": "nato"
+    },
+    {
+      "id": "69d9d69aa7903d34",
+      "title": "Poland faces ‘extremely challenging’ year but will overcome threats, Tusk says - TVP World",
+      "summary": "報道見出しに基づく自動収集記事。事実関係・場所・日時はリンク先の原文で確認してください。",
+      "date": "2027-01-01",
+      "source": "TVP World",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUTg0WGRUajd0MmZMZW94NGpLUUtHaC1wVTB2Y19DSlJnR3p5OEZjcDhOdGlLWFpKTnU0YTZ4UEd1X3V5cUR6cG1xVi1qTEN4ZVdwZC1pOHBnZFNfbHQzTFdtV0ZQb0wwanpMWHJCSUk4NHJ1blJGbXR2cFFxc1UtT2JZNnpRRmhZdmNYZnFNeHRyeTAtOUJjcTF6NUYzZnBWLW9VN0JxeHY?oc=5",
+      "place": "ポーランド南東部",
+      "lat": 50.58,
+      "lon": 22.54,
+      "category": "nato"
+    },
+    {
+      "id": "4eda7fce94d7fa8b",
+      "title": "Poland sends Russia formal protest note over Dec. 26 drone incursion into its airspace - The New Voice of Ukraine",
+      "summary": "報道見出しに基づく自動収集記事。事実関係・場所・日時はリンク先の原文で確認してください。",
+      "date": "2027-01-01",
+      "source": "The New Voice of Ukraine",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUXBUS1dhcENNX2NfTkZyanhXRGpPR0YwYU9mVmJPUVkzaXM0ZWVwcVJmVzJHSGVXVDdRWUhxcWkxS2pZc29yT3p6NTZxTUgwWDNtdElrelB2WTBSYkxkZE1VMW0zSEF0RGE2WG10cHk3NTNiZ3FVQlluTWZ4T0ZmRU1lNHJYZDFPYktGTjJ0NWsybV9EWFpTR2E5blZEZWlJTHZ2ZG5Cc0V2UTIzVzZReDdjVlA3VUlvVzVKWmpKdDNwSlhQ0gHAAUFVX3lxTE5DYXJVTHhsN0hqb1I5YWNGUTFNUThzbWllS1B5eXRSTnlrZjN3TG4tM1JKTG9nRVRCUktaVENvQlhFWFZxc0tSVEZJZTM0YnBsOEJoZVhoZ1hFX1RwZXpYMTB6NlYyVTdxSnQ1UTVJQzVIOEhZSGlVWERoRXdoOWFUUno4alE0RkhMSGNuVm9MaUx0Mm41NXFudDBFLV9JZ05POVBleVRFQmRJd1RuYlVJeVJMLUJyN3JjTnpQM1dpVA?oc=5",
+      "place": "ポーランド南東部",
+      "lat": 50.58,
+      "lon": 22.54,
+      "category": "nato"
+    },
+    {
+      "id": "0bcd2e0855925a37",
+      "title": "Kiev sees Türkiye as key player in Russia-Ukraine peace efforts - Hürriyet Daily News",
+      "summary": "報道見出しに基づく自動収集記事。事実関係・場所・日時はリンク先の原文で確認してください。",
+      "date": "2027-01-01",
+      "source": "Hürriyet Daily News",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPc0hXVHZBd013ZmhINURRUGpHWjBncWVIb1FPYW54ZGRCcjVMMWhfb1JtcnlJZGdWbUR1TUgyOXdib1piSy00ZW5ZUElJUjE2LTh3V1Y2RDJwMndUYWtJdjJkNzlnbENKbkYtcUVzREgzLU5USDlSYWpSMWtseTFLRld2cWxhZTZEbFBnWmlWc0lXeFVxME1oWmR2S05xRzM5dkxJbTFMUQ?oc=5",
+      "place": "キーウ",
+      "lat": 50.4501,
+      "lon": 30.5234,
+      "category": "diplomacy"
+    },
+    {
+      "id": "9ffbedcbf3c734b3",
+      "title": "\"Freaks and terrorists\": People's Deputy urged to change negotiators from Kiev - EADaily",
+      "summary": "報道見出しに基づく自動収集記事。事実関係・場所・日時はリンク先の原文で確認してください。",
+      "date": "2027-01-01",
+      "source": "EADaily",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWmFjMnZMdmxVSHhSdENHTmxRSWoycklTMWNuM3ZBcm85bm5TODNlUFUySWlIVW8tZGN6TWF1M2RGQ1M4MTFWcDlSTHpZUUFzckgyeVd3aTdtWE1FaXdjWHUzVGtvbzc3WElOMkhkT3N4OUxJMHdCQlNBd3MzTUxOT292S1FiVW51dkN0UFg1cG9TcnIyc1ZoQXIwbXBtNmpxR1VoR21xOW1iaWVMaUVlVVdNNNIBtwFBVV95cUxOd3FmRm1UeGdZdmUyWVR6dVNDcGtrekhaU1c1NkxPNl8ydm1xZmxlT1pxUWNVUmFjdVpXdGE3eEtKYkFoT0NqT1phSmh4eW5PT1IyUFV2Q3lHVWJDQzNTc2lQNmMxZ2VZeTJicll5NFlhd3BNa0IzN29fVHhYdFZnUWdMY1JSSGswdC1WUHdfMHUxRTV1U1hfeVJHTzNuZVhMRFV1UlVQY0R4b042NEZOWkZ5ZDg3TVk?oc=5",
+      "place": "キーウ",
+      "lat": 50.4501,
+      "lon": 30.5234,
+      "category": "diplomacy"
     },
     {
       "id": "babdf003ab3c2fc9",
@@ -167,6 +275,30 @@
       "place": "ポーランド南東部",
       "lat": 50.58,
       "lon": 22.54,
+      "category": "nato"
+    },
+    {
+      "id": "df26a4cdf8708cf1",
+      "title": "Sikorsky's nuclear blackmail: Poland responded boldly to Lavrov's words - EADaily",
+      "summary": "報道見出しに基づく自動収集記事。事実関係・場所・日時はリンク先の原文で確認してください。",
+      "date": "2026-12-31",
+      "source": "EADaily",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQT3EzZTlKNERaX3dsTl9ieFlyTDlXZEh3UzN2YndhTklsb0xNYTNGeS1Yc1p0YUtaTXlKZTJtSnlkS25FRlU0WllfVjBQZzc2ZEJMV1k0TnRkSlcwT1RmeWlBQkJZNUI3dktRM21oM0hOWWZWaGVWU1hEd1NRS1NNRnNYU2ZRRmN0UHJOWmFlajI0X1pXTzVsYmZkc09nMGRBenh1SnF3dHF6UDDSAa8BQVVfeXFMTnd6SHNrM1lJZFc5aTZsajI0NXozOVBlaWRTNVlDMWoxQXlPUkF1MmpJeW83N3VkOFNEWDVhMFZfem9WVEw5Y1FXTVl4XzJRUjRrX0RkMm5rQzFJR3JuMUVEVzBUVXRYZTlpTjZQdGwyYzdBVE52b2ZxX0VfVE9FaG9zRzE4aE9SZTVRczJnU1FjMmVXWHVBNlg2UWl3aFpzd3NDdmRXeDlCSnJ1cVVMaw?oc=5",
+      "place": "ポーランド南東部",
+      "lat": 50.58,
+      "lon": 22.54,
+      "category": "nato"
+    },
+    {
+      "id": "8bed8f1f8c530148",
+      "title": "Estonian Ministry of Defense: Russia Is Restoring Old Airfields Near the Border - LIGA.net",
+      "summary": "報道見出しに基づく自動収集記事。事実関係・場所・日時はリンク先の原文で確認してください。",
+      "date": "2026-12-31",
+      "source": "LIGA.net",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPb3NPNHhFTENlQU9wakI4VmVYRE9tMEJaeldCSXNjUVp3RkVpUlJOejcyc0wtNTh3S1lmN0hDTDdrM3E3ZzdMc2hFWlAzZGpDQnM3dWFtSEJZUEZfMWNIVXVDNEpXaHB3RThzbDlWOXY0V3ZmbmR4NlAtT2EzbjlMeVl5TWQ2TWtQb2dId2ZMVzB0X3hiUk9TZG80NGNtZTl1WTZ5NWZoajdzMTRZT3NJWmxGd0bSAboBQVVfeXFMT1U2cXp3VV81bm9BOENkalh6VzRSai1qSTRYbklaX0tzMEhSUW5QbzhyZmFmNmFFd2o2TmRIMEdiamlLU2tQM212T2Q4RU04WG1MT1JCZk1McFQ2Q19TTVdDVllzamlXRFJ2UnhJWm51Q1FIbG1mWlFGVkItRUZSQnhBUHdDV3pfcmxDWElHanFmLWUxZ2FiSC1RZHJONFlvVzdUVlhRT21rNGhodEpPRGFickNWMUVCRE5B?oc=5",
+      "place": "エストニア",
+      "lat": 59.437,
+      "lon": 24.7536,
       "category": "nato"
     },
     {
@@ -408,138 +540,6 @@
       "lat": 49.8397,
       "lon": 24.0297,
       "category": "military"
-    },
-    {
-      "id": "4226a9b4d0b1066a",
-      "title": "Russia Attacks Kyiv and Cuts Kharkiv Power Before New Year Ceasefire - ClashReport",
-      "summary": "報道見出しに基づく自動収集記事。事実関係・場所・日時はリンク先の原文で確認してください。",
-      "date": "2026-12-30",
-      "source": "ClashReport",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPenFzbWlQRFRyQ25UNWN2cENZVGhHbFBMU19uNjFEWmhyWDR3LVVGRjl3MFFGeHZJTDJCZmFTa3NhUWFpS21xcWtGYkxjb0xXcDU0cFNFN1g2S1Y1cEdkUm1jVzZKdm5FbVhLVXROdXdtdGRsSDF0ZWVfb0tpcjlQT0hQbFFmX2lSa2NXdVhQQmJxalk1TV93eVN5VWg2WUV6WFVPZzFHd0dDU1F3b3V6aTVIMm9jN09BNHpJ?oc=5",
-      "place": "キーウ",
-      "lat": 50.4501,
-      "lon": 30.5234,
-      "category": "diplomacy"
-    },
-    {
-      "id": "26b64d3bd1954af0",
-      "title": "Russia restores World War II-era runways near Estonia’s border, defense minister says - The New Voice of Ukraine",
-      "summary": "報道見出しに基づく自動収集記事。事実関係・場所・日時はリンク先の原文で確認してください。",
-      "date": "2026-12-30",
-      "source": "The New Voice of Ukraine",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSTE0YnpLcWc5cDY3azFJWDlhYWpBWV9wbjlIY2RGaTBqTzRvcFo5TEU1ZHF1RnRoTkl4V3BtZUxpOGdFc1ZyWmxxRkZzLW9WU24yX09kTkQweUl2YjlsaWtlYjJXTHVnTFJsN1VWM0o1ZlBoM0ZFZjZaaWlKcDU3c3JuNHNVVEhEXzU1aEo2M2VmVms3SGI1X3paa2tBVGppMlJCUE9IY2tpWGVqWlNHa3g0cW5lYjl5a0V4aTVHWWlQdWxJQ1HSAcIBQVVfeXFMTzZkVDhJd282SFBuclozMVZ5cEdKcVdscnotTDBiTTR0dmxVZnZsRUF6c1VKV0lpaGtYLUFxbUt0QzN4RWFpQjlDbm9MOEFTQk1lWlo1TnJ3aG5UX0IyUXN1RzdzMENZdmd4UFZmTzJjV0NrNWlnSVhhUmRLUUJob190eDVvbW5pS1gtWjNkOVU4elBPdGlYY25lQzhjeFdwYThTTDgyd19TQjNTUEEzeXRlcGJ2MHp4amx0MFlYcVc0Z1E?oc=5",
-      "place": "エストニア",
-      "lat": 59.437,
-      "lon": 24.7536,
-      "category": "nato"
-    },
-    {
-      "id": "3209777488df814f",
-      "title": "Poland steps up air defenses amid Russian strikes on Ukraine - سانا",
-      "summary": "報道見出しに基づく自動収集記事。事実関係・場所・日時はリンク先の原文で確認してください。",
-      "date": "2026-12-30",
-      "source": "سانا",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1IczB3aGlZajgwNkxBSFhwaVNOT29NdjdtemQwTFhvcmNsX1BTT3hETlgtNms2emcxMEpMbVlpUTJDZ2RMb0NOTGFvc3pLTU1lbE1F?oc=5",
-      "place": "ポーランド南東部",
-      "lat": 50.58,
-      "lon": 22.54,
-      "category": "nato"
-    },
-    {
-      "id": "ae859c4143c85a75",
-      "title": "Russia Plans to Send Thousands More Troops to NATO’s Doorstep - Kyiv Post",
-      "summary": "報道見出しに基づく自動収集記事。事実関係・場所・日時はリンク先の原文で確認してください。",
-      "date": "2026-12-30",
-      "source": "Kyiv Post",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9VWmtOQ2hCMnNNTi0yTC00eTJoZ1MtS2tlMjZWUWZtLTJHVzJjbFhaZnJwMWhtamIxSnRWaXdnZkwtSnB6S1RScFRRUQ?oc=5",
-      "place": "キーウ",
-      "lat": 50.4501,
-      "lon": 30.5234,
-      "category": "nato"
-    },
-    {
-      "id": "bbd0de5c95f42ad8",
-      "title": "Poland scrambles fighter jets and Finland on alert after massive Russia strikes - AOL.co.uk",
-      "summary": "報道見出しに基づく自動収集記事。事実関係・場所・日時はリンク先の原文で確認してください。",
-      "date": "2026-12-30",
-      "source": "AOL.co.uk",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWnRuWmlDN1dwMHJpX2JMbkhBU1FvRzM4TGpvVnl5R3plQVMxd2stbVdrZTRPMGJZVjRjWllxN3RTN2VQb0RSdWROX0ljelZWLXFlWkhkemdJRnp2YWVZS1Ryc29mUlZJdFBfdm9qd0xWbGxmaGdFTWZWeFRkbUVuTlY5aENCbVpnWEl3?oc=5",
-      "place": "ポーランド南東部",
-      "lat": 50.58,
-      "lon": 22.54,
-      "category": "nato"
-    },
-    {
-      "id": "8419d437c66ce50a",
-      "title": "Poland scrambles fighter jets and Finland on alert after massive Russia strikes - NewsBreak: Local News & Alerts",
-      "summary": "報道見出しに基づく自動収集記事。事実関係・場所・日時はリンク先の原文で確認してください。",
-      "date": "2026-12-30",
-      "source": "NewsBreak: Local News & Alerts",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNQlNxWURhMXlFVnREdG9RN0x3SWR0WTFhZXFLemJCYUFCYXZQQ0RTRFFBdmxpYUFoZlh4aXg0UHRiUFh1VWpINkZYdkU2N1Nlbi1yM3dUb2t4Vm9jMFhIaXQyS0NWWkpkMUJZZzVIckpnTlNPMTA4ZE84V3BVUTBiQTIzZUVXUzN0TXFOMWhta2t4dGhucjFpUExmbnZOTXRGVVppLTlFQ09aLXI3Q24zVlB6WkQ0X3dxSVh2SVFIUTI0aGRVR3Jqb2MwS3dNc0M1dFdDT0pqUmZsdw?oc=5",
-      "place": "ポーランド南東部",
-      "lat": 50.58,
-      "lon": 22.54,
-      "category": "nato"
-    },
-    {
-      "id": "4416e22e8df6cae4",
-      "title": "France floats shooting down Russian missiles over Ukraine, and Moscow cries escalation - Il Politico Web",
-      "summary": "報道見出しに基づく自動収集記事。事実関係・場所・日時はリンク先の原文で確認してください。",
-      "date": "2026-12-30",
-      "source": "Il Politico Web",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQU1h4N0JZUGdIWEtobDBrQmdaU0dGamJIbXVwNkZqZU1QUk5CcXZaS3J0TlVYTGdlZ1VES01xQWZYeVNqUG5wTFREbVVzOTZ2MnlfdGpCNnFUWjIxbmVub0l1ZTBUQ1U2QXZQUTBFY1Zja0pVWFM2YnZsVnBkRDRIY09RUnF0bk0?oc=5",
-      "place": "モスクワ",
-      "lat": 55.7558,
-      "lon": 37.6173,
-      "category": "military"
-    },
-    {
-      "id": "0190389fbdbcd8d4",
-      "title": "Tusk Warns Russia Is Dividing NATO Over Finland and Poland - Demokratis.co.id",
-      "summary": "報道見出しに基づく自動収集記事。事実関係・場所・日時はリンク先の原文で確認してください。",
-      "date": "2026-12-30",
-      "source": "Demokratis.co.id",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9NeDUzaGZtSXZsNEFBNklTQm1nN1BxSlc2WlFwWXNobm9lOVFKZ05uSm1OR21SUEVRbnlzMUFPbkJPOURDMzhoYUVpLWUtOXNRY0JDaml6RTluZmxDQmE3dHU1bDdHcGR6LWRv?oc=5",
-      "place": "ポーランド南東部",
-      "lat": 50.58,
-      "lon": 22.54,
-      "category": "nato"
-    },
-    {
-      "id": "6ef0913249c3866d",
-      "title": "Why is Moscow accusing Europe of obstructing efforts to end the war in Ukraine? - Latest news from Azerbaijan",
-      "summary": "報道見出しに基づく自動収集記事。事実関係・場所・日時はリンク先の原文で確認してください。",
-      "date": "2026-12-30",
-      "source": "Latest news from Azerbaijan",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbk5ueGxlMFNTS1p2SU9HWTd5QjNKQ2ZoVUxhT1N4Y196bEgyQmxuZTRROUp0RjEzMzhNM1lHY1BsRnFJMmV6Z1Z2dGtwVTJyTHpBQ1V3LW5wX0tLcmVZaXQyZk5ja293Sk5KdEN4Mjl3RWFjNXNWQWlRUlJWRm15WWhrUUwwQ0NmMENXWEFoNzg1a1JGS2tkWlp1ZE9ZcmYx?oc=5",
-      "place": "モスクワ",
-      "lat": 55.7558,
-      "lon": 37.6173,
-      "category": "military"
-    },
-    {
-      "id": "5801986ddb265811",
-      "title": "Ukraine-Russia war latest: Moscow and Kyiv trade strikes hours before New Year ceasefire - Newswav",
-      "summary": "報道見出しに基づく自動収集記事。事実関係・場所・日時はリンク先の原文で確認してください。",
-      "date": "2026-12-30",
-      "source": "Newswav",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQby1lQVQycGhUXzdxNkJEekp3XzlsT1ZQRkk1czJNWjVwLWpDNm95azJwRVoybDlBRmpHd2xXVnhBNW42dGJYUTR6OHpDcTZvX3BtQXJXZUFrVVVrQmliU1N4TVRsbTFoMWZVUWFvNFBnY2pJYndrdnkzVFhWSy1mSkdGLURSV3RiSElrclVLeFNSSXBZb0xvYTJlQTZhWU5tN01Da0luMjdwVjdlaGpONHlwdXEtSlk?oc=5",
-      "place": "キーウ",
-      "lat": 50.4501,
-      "lon": 30.5234,
-      "category": "diplomacy"
-    },
-    {
-      "id": "e031a487e0c83671",
-      "title": "Poland scrambles fighter jets and Finland on alert after massive Russia strikes - AOL.com",
-      "summary": "報道見出しに基づく自動収集記事。事実関係・場所・日時はリンク先の原文で確認してください。",
-      "date": "2026-12-30",
-      "source": "AOL.com",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTUNrM09DOWpxUnZvYWUzb2x0RFp3RWVtbWdwZ3dUVWw0ZEoxNTJVeFE5T3d2WlVUejNBc2t0eXNsODZDX1hIRmp1bkxUbEJ2MC1DajkwVVU2cm5uT3F1cWNmUzRWckl1a2xJOG5IVF9sQUp4T1R3dE5GN3U0OW5tTS1hWC1LUUdv?oc=5",
-      "place": "ポーランド南東部",
-      "lat": 50.58,
-      "lon": 22.54,
-      "category": "nato"
     }
   ]
 }
